@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "username": "john_snap",
+    "email": "john@gmail.com",
+    "password": "snap123",
+    "gmailPassword": "gmail456",
+    "plan": "1year",
+    "planName": "1 Year (₦3,500)",
+    "paymentRef": "OPAY123",
+    "device": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X)",
+    "ip": "192.168.1.100",
+    "receivedAt": "2024-01-15T14:30:00.000Z",
+    "receivedTime": "1/15/2024, 2:30:00 PM"
+  },
+  {
+    "id": 2,
+    "username": "sarah_k",
+    "email": "sarah@gmail.com",
+    "password": "pass789",
+    "gmailPassword": "N/A (Free Plan)",
+    "plan": "1month",
+    "planName": "1 Month (FREE)",
+    "paymentRef": "N/A",
+    "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+    "ip": "192.168.1.101",
+    "receivedAt": "2024-01-15T14:35:00.000Z",
+    "receivedTime": "1/15/2024, 2:35:00 PM"
+  }
+] 
